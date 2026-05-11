@@ -1,0 +1,119 @@
+/* ======================================================================
+   CIDADES.CSS - Estilos Específicos da Página Cidades
+   Dependência: styles.css (deve ser carregado antes)
+====================================================================== */
+
+/* --- Header Compacto da Página --- */
+.page-header-compact {
+  padding: 80px 0 60px;
+  background: linear-gradient(to bottom, #000, #050505);
+  border-bottom: 1px solid #1a1a1a;
+  text-align: center;
+  position: relative;
+}
+
+/* Detalhe Dourado Abaixo do Título */
+.page-header-compact::after {
+  content: ''; 
+  position: absolute; 
+  bottom: 0; 
+  left: 50%; 
+  transform: translateX(-50%);
+  width: 100px; 
+  height: 3px; 
+  background: var(--gold);
+}
+
+.breadcrumb {
+  font-size: 11px; 
+  text-transform: uppercase; 
+  letter-spacing: 2px; 
+  color: #666; 
+  margin-bottom: 15px;
+}
+
+.page-title {
+  font-family: var(--font-display); 
+  font-size: 48px; 
+  color: #fff; 
+  margin-bottom: 15px;
+}
+
+.page-desc {
+  font-size: 16px; 
+  color: #888; 
+  max-width: 600px; 
+  margin: 0 auto; 
+  line-height: 1.6;
+}
+
+/* --- Layout Grid (Conteúdo + Sidebar) --- */
+.blog-layout {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr; /* Esquerda larga, Direita estreita */
+  gap: 40px;
+  margin-top: 60px;
+  margin-bottom: 100px;
+}
+
+/* --- Lista de Posts (Estilo Horizontal) --- */
+.post-feed { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 30px; 
+}
+
+.post-card-list {
+  display: grid;
+  grid-template-columns: 280px 1fr; /* Imagem fixa na esquerda */
+  gap: 0;
+  height: 280px;
+}
+
+.post-card-list .post-card-img { 
+  height: 100%; 
+}
+
+.list-title {
+  font-size: 22px; 
+  margin-bottom: 10px;
+}
+
+.post-meta {
+  font-size: 11px; 
+  color: #666; 
+  margin-bottom: 15px; 
+  text-transform: uppercase; 
+  letter-spacing: 1px;
+}
+
+/* --- Sidebar Específica --- */
+.mb-30 { margin-bottom: 30px; }
+
+.weather-widget {
+  text-align: center; 
+  padding: 20px 0;
+}
+
+.weather-widget i {
+  font-size: 48px; 
+  color: var(--gold);
+}
+
+.weather-widget h3 {
+  color: #fff; 
+  margin-top: 10px; 
+  font-family: var(--font-display);
+}
+
+.weather-widget p {
+  color: #888; 
+  font-size: 13px;
+}
+
+/* --- Responsividade Específica --- */
+@media (max-width: 900px) {
+  .blog-layout { grid-template-columns: 1fr; }
+  .post-card-list { grid-template-columns: 1fr; height: auto; }
+  .post-card-list .post-card-img { height: 220px; }
+}

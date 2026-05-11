@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>DEXOHALL | Cidades</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css" />
+  
+  <link rel="stylesheet" href="cidades.css" />
+
+  <script src="script.js" defer></script> <script src="cidades.js" defer></script> </head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="main-header">
+  <div class="header-top">
+    <div class="container header-top-inner">
+      <div class="brand-area">
+        <div class="brand-logo">D</div>
+        <div class="brand-text"><span>DEXOHALL</span><small>CONSTRUTORA</small></div>
+      </div>
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquise um assunto..." />
+        <button><i class="ri-search-line"></i></button>
+      </div>
+    </div>
+  </div>
+  <div class="header-bottom">
+    <div class="container header-bottom-inner">
+      <div class="categories-wrapper">
+        <div class="categories-btn">
+          <i class="ri-menu-line"></i> CATEGORIAS <i class="ri-arrow-down-s-line ml-auto"></i>
+        </div>
+        <ul class="categories-dropdown">
+          <li><a href="#"><i class="ri-lightbulb-flash-line"></i> Inovação</a></li>
+          <li><a href="#"><i class="ri-building-2-line"></i> Mercado</a></li>
+          <li><a href="cidades.html"><i class="ri-building-4-line"></i> Cidades</a></li>
+        </ul>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">HOME</a>
+        <a href="#">SOBRE NÓS</a>
+        <a href="cidades.html" class="active">BLOG</a>
+        <a href="#">PORTFÓLIO</a>
+        <a href="#">CONTATO</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<section class="page-header-compact">
+  <div class="container">
+    <div class="breadcrumb">Home / Blog / Cidades</div>
+    <h1 class="page-title">Cidades & Bairros</h1>
+    <p class="page-desc">
+      Guias exclusivos sobre valorização, infraestrutura e estilo de vida nos principais vetores de crescimento de São Paulo.
+    </p>
+  </div>
+</section>
+
+<main class="container">
+  <div class="blog-layout">
+    
+    <div class="post-feed">
+      
+      <article class="post-card post-card-list glass-panel">
+        <div class="post-card-img">
+          <img src="https://images.pexels.com/photos/3935332/pexels-photo-3935332.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mulher planta">
+        </div>
+        <div class="post-card-body">
+          <span class="badge-pill">Destaque</span>
+          <h2 class="post-title list-title">Vale a pena comprar na planta em 2026?</h2>
+          <div class="post-meta">04 NOV • 14 min leitura</div>
+          <p class="post-excerpt">Entenda os principais riscos e vantagens, o potencial de valorização real e como blindar seu patrimônio durante a obra.</p>
+          <a href="#" class="link-gold">Ler análise completa →</a>
+        </div>
+      </article>
+
+      <article class="post-card post-card-list glass-panel">
+        <div class="post-card-img">
+          <img src="https://images.pexels.com/photos/302769/pexels-photo-302769.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Metrô">
+        </div>
+        <div class="post-card-body">
+          <span class="badge-pill">Mobilidade</span>
+          <h2 class="post-title list-title">Apartamentos próximos ao metrô</h2>
+          <div class="post-meta">03 NOV • 8 min leitura</div>
+          <p class="post-excerpt">Mobilidade é o novo luxo. Veja o mapa de valorização das novas linhas laranja e ouro do metrô de SP.</p>
+          <a href="#" class="link-gold">Ler análise completa →</a>
+        </div>
+      </article>
+
+      <article class="post-card post-card-list glass-panel">
+        <div class="post-card-img">
+          <img src="https://images.pexels.com/photos/276724/pexels-photo-276724.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sala">
+        </div>
+        <div class="post-card-body">
+          <span class="badge-pill">Bairros</span>
+          <h2 class="post-title list-title">Raio-X: Parque Continental</h2>
+          <div class="post-meta">29 AGO • 11 min leitura</div>
+          <p class="post-excerpt">Um oásis na zona oeste. Descubra porque o Parque Continental se tornou o queridinho das famílias.</p>
+          <a href="#" class="link-gold">Ler análise completa →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <aside class="sidebar">
+      <div class="widget-box glass-panel mb-30">
+        <div class="widget-head flex-between">Localização</div>
+        <div class="weather-widget">
+          <i class="ri-sun-cloudy-line"></i>
+          <h3>São Paulo, SP</h3>
+          <p>24°C • Parcialmente nublado</p>
+        </div>
+      </div>
+
+      <div class="widget-box glass-panel">
+        <div class="widget-head">
+          <span class="dot-live"></span> Mercado
+        </div>
+        <div class="stock-list" id="sidebarMarketList"></div> 
+        <div class="widget-foot">Atualizado agora</div>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer class="main-footer">
+  <div class="footer-cta">
+    <span class="cta-eyebrow">Newsletter</span>
+    <h2 class="cta-title">Receba nossos relatórios</h2>
+    <p class="cta-text">Análises profundas que não publicamos no blog.</p>
+  </div>
+  <div class="footer-bottom">
+    <div class="fb-col">
+      <div class="f-brand">DEXOHALL <small>CONSTRUTORA</small></div>
+      <div class="f-social-circles">
+        <a href="#"><i class="ri-instagram-line"></i></a>
+        <a href="#"><i class="ri-whatsapp-line"></i></a>
+        <a href="#"><i class="ri-linkedin-fill"></i></a>
+      </div>
+    </div>
+    <div class="fb-col">
+      <h5>NAVEGAÇÃO</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Política de Privacidade</a></li>
+      </ul>
+    </div>
+    <div class="footer-copyright">
+      © 2025 Dexohall Construtora.
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="Topo"><i class="ri-arrow-up-line"></i></button>
+
+</body>
+</html>

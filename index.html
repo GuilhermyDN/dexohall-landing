@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>DEXOHALL | Construtora</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="noise-overlay"></div>
+
+    <div class="page-wrapper">
+
+        <header class="main-header">
+            <div class="header-top">
+                <div class="container header-top-inner">
+                    <div class="brand-area">
+                        <div class="brand-logo">D</div>
+                        <div class="brand-text">
+                            <span>DEXOHALL</span>
+                            <small>CONSTRUTORA</small>
+                        </div>
+                    </div>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Pesquise um assunto..." />
+                        <button><i class="ri-search-line"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-bottom">
+                <div class="container header-bottom-inner">
+                    <div class="categories-wrapper">
+                        <div class="categories-btn">
+                            <i class="ri-menu-line"></i> CATEGORIAS DE NOTÍCIAS <i
+                                class="ri-arrow-down-s-line ml-auto"></i>
+                        </div>
+                        <ul class="categories-dropdown">
+                            <li><a href="#"><i class="ri-lightbulb-flash-line"></i> Inovação e Tecnologia</a></li>
+                            <li><a href="#"><i class="ri-line-chart-line"></i> Finanças e Investimentos</a></li>
+                            <li><a href="#"><i class="ri-building-2-line"></i> Mercado Imobiliário</a></li>
+                            <li><a href="#"><i class="ri-home-gear-line"></i> Decoração e Construção</a></li>
+                            <li><a href="#"><i class="ri-community-line"></i> Condomínios e Moradia</a></li>
+                            <li><a href="./cidades.html"><i class="ri-building-4-line"></i> Cidades</a></li>
+                            <li><a href="#"><i class="ri-cup-line"></i> Estilo de Vida</a></li>
+                            <li><a href="#"><i class="ri-calendar-event-line"></i> Eventos</a></li>
+                            <li class="highlight-item"><a href="#"><i class="ri-gift-line"></i> Lançamentos</a></li>
+                        </ul>
+                    </div>
+
+                    <nav class="main-nav">
+                        <a href="#" class="active">HOME</a>
+                        <a href="#">SOBRE NÓS</a>
+                        <a href="#">BLOG</a>
+                        <a href="#">PORTFÓLIO</a>
+                        <a href="#">CONTATO</a>
+                    </nav>
+
+                    <div class="system-link">
+                        <a href="#">SISTEMA INTERNO</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero-slider-section">
+            <div class="hero-slider" id="heroSlider">
+                <div class="slide active">
+                    <div class="slide-bg">
+                        <img src="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                            alt="Engenharia">
+                        <div class="slide-overlay-blue"></div>
+                    </div>
+                    <div class="container slide-content-container">
+                        <div class="slide-text-content">
+                            <span class="slide-eyebrow">Confie na Excelência da DEXOHALL</span>
+                            <h1 class="slide-title">PBQP-H Nível A <br>e <br>ISO 9001:2015</h1>
+                            <p class="slide-desc">Segurança, eficiência e valor para seus investimentos imobiliários com
+                                dupla certificação.</p>
+                            <div class="slide-badges">
+                                <div class="badge-iso"><i class="ri-building-line"></i> PBQP-H</div>
+                                <div class="badge-iso"><i class="ri-global-line"></i> ISO 9001</div>
+                            </div>
+                            <button class="btn-outline-gold">CLIQUE AQUI</button>
+                        </div>
+                        <div class="slide-visual-extra">
+                            <div class="trust-seal">
+                                <h3>Confie nos melhores!</h3>
+                                <p>100% dos requisitos de qualidade atendidos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <div class="slide-bg">
+                        <img src="https://images.pexels.com/photos/224924/pexels-photo-224924.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                            alt="Arquitetura">
+                        <div class="slide-overlay-dark"></div>
+                    </div>
+                    <div class="container slide-content-container">
+                        <div class="slide-text-content">
+                            <span class="slide-eyebrow">Lançamento Exclusivo</span>
+                            <h1 class="slide-title">Reserva <br>Continental</h1>
+                            <p class="slide-desc">Design contemporâneo. Apartamentos de 2 e 3 dormitórios com varanda
+                                gourmet integrada.</p>
+                            <button class="btn-outline-gold">SAIBA MAIS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-arrow prev" id="prevBtn">❮</button>
+                <button class="slider-arrow next" id="nextBtn">❯</button>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+
+        <main class="main-content">
+
+            <section class="section section-magazine">
+                <div class="container">
+                    <div class="section-header center">
+                        <span class="section-eyebrow">Editorial</span>
+                        <h2 class="section-title">Insights de <em>Mercado</em></h2>
+                        <p class="section-subtitle">Acesse análises de mercado, guias e notícias selecionadas
+                            especialmente para você.</p>
+                    </div>
+
+                    <div class="magazine-grid">
+                        <article class="mag-item mag-main glass-panel">
+                            <div class="mag-img">
+                                <img src="https://images.pexels.com/photos/256381/pexels-photo-256381.jpeg?auto=compress&cs=tinysrgb&w=1260"
+                                    alt="Microscópio/Análise">
+                            </div>
+                            <div class="mag-content">
+                                <span class="badge-gold">Destaque</span>
+                                <h3>Análise Macroeconômica: O impacto do dólar na construção civil em 2025</h3>
+                            </div>
+                        </article>
+
+                        <div class="mag-sidebar">
+                            <article class="mag-item mag-sm glass-panel">
+                                <div class="mag-img">
+                                    <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260"
+                                        alt="Interior Luxo">
+                                </div>
+                                <div class="mag-content sm">
+                                    <h3>Design de Interiores: Minimalismo Warm</h3>
+                                </div>
+                            </article>
+
+                            <article class="mag-item mag-sm glass-panel">
+                                <div class="mag-img">
+                                    <img src="https://images.pexels.com/photos/5716001/pexels-photo-5716001.jpeg?auto=compress&cs=tinysrgb&w=1260"
+                                        alt="Telas Financeiras">
+                                </div>
+                                <div class="mag-content sm">
+                                    <h3>Tech & Real Estate: A era dos dados</h3>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div class="card-row">
+                        <article class="post-card glass-panel">
+                            <div class="post-card-img">
+                                <img src="https://images.pexels.com/photos/4386321/pexels-photo-4386321.jpeg?auto=compress&cs=tinysrgb&w=800"
+                                    alt="Documentos">
+                            </div>
+                            <div class="post-card-body">
+                                <span class="badge-pill">Finanças</span>
+                                <h4>Guia FGTS 2026: Estratégias de Liquidez</h4>
+                                <p>Como utilizar seu saldo para maximizar a entrada no seu imóvel novo sem comprometer a
+                                    renda.</p>
+                                <a href="#" class="link-gold">Ler análise →</a>
+                            </div>
+                        </article>
+
+                        <article class="post-card glass-panel">
+                            <div class="post-card-img">
+                                <img src="https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&cs=tinysrgb&w=800"
+                                    alt="Planta">
+                            </div>
+                            <div class="post-card-body">
+                                <span class="badge-pill">Tendências</span>
+                                <h4>Off-plan: A matemática da valorização</h4>
+                                <p>Por que comprar na planta ainda é a melhor estratégia para investidores
+                                    conservadores.</p>
+                                <a href="#" class="link-gold">Ler análise →</a>
+                            </div>
+                        </article>
+
+                        <article class="post-card glass-panel">
+                            <div class="post-card-img">
+                                <img src="https://images.pexels.com/photos/462331/pexels-photo-462331.jpeg?auto=compress&cs=tinysrgb&w=800"
+                                    alt="Cidade">
+                            </div>
+                            <div class="post-card-body">
+                                <span class="badge-pill">Cidades</span>
+                                <h4>O impacto do transporte no m²</h4>
+                                <p>Análise detalhada das novas linhas de metrô e como elas transformam o valor da
+                                    região.</p>
+                                <a href="#" class="link-gold">Ler análise →</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-darker">
+                <div class="container bottom-grid">
+
+                    <div class="widget-box glass-panel">
+                        <div class="widget-head">
+                            <span class="dot-live"></span> Mercado Ao Vivo
+                        </div>
+
+                        <div class="stock-list" id="marketList">
+                            <div class="stock-row">
+                                <div><strong>IBOV</strong> <small>Ibovespa</small></div>
+                                <div class="text-right"><span>128k</span> <span class="green">+1.2%</span></div>
+                            </div>
+                            <div class="stock-row">
+                                <div><strong>PETR4</strong> <small>Petrobras</small></div>
+                                <div class="text-right"><span>38.40</span> <span class="red">-0.5%</span></div>
+                            </div>
+                            <div class="stock-row">
+                                <div><strong>VALE3</strong> <small>Vale</small></div>
+                                <div class="text-right"><span>62.10</span> <span class="green">+0.8%</span></div>
+                            </div>
+                        </div>
+                        <div class="widget-foot">Dados com delay de 15min</div>
+                    </div>
+
+                    <div class="widget-box glass-panel">
+                        <div class="widget-head flex-between">
+                            <span>@Dexohall_Official</span>
+                            <a href="#" class="link-gold-sm">Seguir</a>
+                        </div>
+                        <div class="insta-row">
+                            <div class="insta-pic"><img
+                                    src="https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                    alt=""></div>
+                            <div class="insta-pic"><img
+                                    src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                    alt=""></div>
+                            <div class="insta-pic"><img
+                                    src="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                    alt=""></div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="main-footer">
+            <div class="footer-cta">
+                <span class="cta-eyebrow">Cadastre-se Agora</span>
+                <h2 class="cta-title">Receba Insights Exclusivos</h2>
+                <p class="cta-text">Tenha acesso a conteúdos premium, notícias e tendências em primeira mão.</p>
+            </div>
+
+            <div class="footer-values">
+                <div class="value-item">
+                    <i class="ri-bar-chart-grouped-line"></i>
+                    <div>
+                        <h4>Arquitetura Inovadora</h4>
+                        <p>Design contemporâneo e tecnologia</p>
+                    </div>
+                </div>
+                <div class="value-item">
+                    <i class="ri-group-line"></i>
+                    <div>
+                        <h4>Cuidado com as Pessoas</h4>
+                        <p>Compromisso além da construção</p>
+                    </div>
+                </div>
+                <div class="value-item">
+                    <i class="ri-trophy-line"></i>
+                    <div>
+                        <h4>Superação de Desafios</h4>
+                        <p>Movidos pela coragem</p>
+                    </div>
+                </div>
+                <div class="value-item">
+                    <i class="ri-scales-line"></i>
+                    <div>
+                        <h4>Transparência e Ética</h4>
+                        <p>Relações sólidas e duradouras</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="fb-col">
+                    <div class="f-brand">DEXOHALL <small>CONSTRUTORA</small></div>
+                    <p class="address">Av. Hilário Pereira de Souza, 406<br>Torre Osasco - Osasco/SP</p>
+                    <div class="f-social-circles">
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-linkedin-fill"></i></a>
+                        <a href="#"><i class="ri-whatsapp-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="fb-col">
+                    <h5>LINKS RÁPIDOS</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Portfólio</a></li>
+                    </ul>
+                </div>
+
+                <div class="fb-col">
+                    <h5>LEGAL</h5>
+                    <ul>
+                        <li><a href="#">Privacidade</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+
+                <div class="fb-col">
+                    <h5>NEWSLETTER</h5>
+                    <form class="fn-form">
+                        <input type="email" placeholder="Email corporativo" required>
+                        <button type="submit">ASSINAR</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-copyright">
+                © 2025 Dexohall Construtora. Todos os direitos reservados.
+            </div>
+        </footer>
+
+        <button id="scrollTop" aria-label="Voltar ao topo"><i class="ri-arrow-up-line"></i></button>
+
+    </div>
+</body>
+
+</html>
